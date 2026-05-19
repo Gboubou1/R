@@ -1,4 +1,4 @@
-# ERP System Releases
+# System Releases
 
 Public release repository for desktop app updates.
 
